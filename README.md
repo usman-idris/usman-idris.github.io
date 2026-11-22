@@ -5,7 +5,7 @@ A complete, build-free portfolio for **https://usman-idris.github.io/**.
 ## What is included
 
 - Home, About, Skills, Experience, and Contact sections.
-- Seven featured project case studies and eight supporting projects.
+- Eight featured project case studies and eight supporting projects.
 - Client work, software development, and cybersecurity filters.
 - Real Hadum Dictionary and Decoy Forge screenshots; designed topic illustrations for other projects (not simulated application screenshots).
 - Optimised portrait, local images, downloadable two-page résumé, favicon, social preview image, sitemap, and custom 404 page.
@@ -86,7 +86,7 @@ gallery: [
 
 Put those image files in `assets/images` before committing. Without a screenshot, choose a designed topic illustration: `architecture`, `community`, `authentication`, `password`, or `automation`.
 
-The original seven projects also have a `page` field for a short HTML URL. Omit it on new projects to use the automatic generic page. If you want a dedicated short URL later, copy an existing file from `projects/`, change its `<title>`, description, canonical URL, and `data-project` value, then set `page: 'projects/my-new-project.html'`. Add that URL to `sitemap.xml` too. This is optional and does not require a build.
+The original projects also have a `page` field for a short HTML URL. Omit it on new projects to use the automatic generic page. If you want a dedicated short URL later, copy an existing file from `projects/`, change its `<title>`, description, canonical URL, and `data-project` value, then set `page: 'projects/my-new-project.html'`. Add that URL to `sitemap.xml` too. This is optional and does not require a build.
 
 ## Add supporting work
 
@@ -124,3 +124,8 @@ The résumé PDF was prepared from the latest supplied CV, with Hadum's delivery
 The site includes semantic landmarks and headings, keyboard-operable buttons, a skip link, visible focus styles, image descriptions, live filter-result announcements, and reduced-motion support. The mobile menu supports Escape. Contact details and résumé links remain available without JavaScript; project cards and full case-study content need JavaScript.
 
 Everything needed for the site is local. WHEEI, GitHub, LinkedIn, and email open only when a visitor follows those links. This static site does not process form submissions.
+
+
+## November 2026 update
+
+Animal Matching Game is included as a completed personal learning project, with Head First C# attribution, source and Windows screenshots. Configured targets are distinguished from tested releases. CyberGs 5.0 recognition records Group I’s first place and 87.5/100 final judges’ team average, links the official results, and preserves the supplied results screenshot. Decoy Forge retains team attribution and prototype limitations. The lecturer start date is October 2025, following the owner’s correction.
