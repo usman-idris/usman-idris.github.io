@@ -1,9 +1,8 @@
-/* Project catalogue: edit project data here; no build step is required.
-   New projects without a page field use project.html?id=YOUR-ID. */
+/* Project catalogue: edit project data here; no build step is required. */
 window.PORTFOLIO = {
   "name": "Usman Idris Kwaru",
   "email": "kwaru91@gmail.com",
-  "linkedin": "https://www.linkedin.com/in/usman-kwaru-61754aa0/",
+  "linkedin": "https://www.linkedin.com/in/usman-idris-kwaru-61754aa0/",
   "github": "https://github.com/usman-idris",
   "projects": [
     {
@@ -70,7 +69,7 @@ window.PORTFOLIO = {
         "Cybersecurity",
         "Software Development"
       ],
-      "status": "Winning team · CyberGs 5.0 Hackathon",
+      "status": "Overall winner · Group I, CyberGs 5.0",
       "type": "Cyber deception & detection",
       "summary": "An AI-assisted honeytoken prototype that generates believable decoys and turns simulated intruder interactions into visible alerts.",
       "stack": [
@@ -93,7 +92,7 @@ window.PORTFOLIO = {
       "demo": null,
       "private": true,
       "role": "Code developer · Group I, CYBERGs 5.0",
-      "context": "Developed for the four-week CyberGs 5.0 Cybersecurity & AI Hackathon organised by Panoramic Synergy Enterprises Ltd. Group I won the final judges’ ranking with an average of 87.5/100, scored by all four judges. I developed all project code. Team members: Usman Idris Kwaru, Methusella Nyongesa Misiko, and Vanessa Baah-Williams.",
+      "context": "Developed for the four-week CyberGs 5.0 Cybersecurity & AI Hackathon organised by Panoramic Synergy Enterprises Ltd. Group I won the final judges’ ranking with an average of 87.5/100, scored by all four judges. I developed all project code. Team members: Usman Idris Kwaru, Methusella Nyongesa Misiko, and Vanessa Baah-Willliams. I received a Certificate of Achievement recognising my contribution as an overall winner, a Certificate of Participation, and the official participation badge.",
       "problem": "Generic decoys can look out of place, and a detection alert alone may not help a non-specialist understand what to investigate next.",
       "solution": "I built a local demonstration that creates organisation-aware fictional decoys, scores their believability, suggests placement, and displays trigger events alongside response guidance.",
       "features": [
@@ -120,6 +119,31 @@ window.PORTFOLIO = {
           "url": "assets/images/cybergs-final-results.png",
           "label": "Saved results screenshot",
           "local": true
+        },
+        {
+          "label": "Winning certificate (PDF)",
+          "url": "assets/documents/cybergs/overall-winner.pdf",
+          "local": true
+        },
+        {
+          "label": "Participation certificate (PDF)",
+          "url": "assets/documents/cybergs/participation.pdf",
+          "local": true
+        },
+        {
+          "label": "Official participation badge",
+          "url": "assets/images/cybergs-participation-badge.png",
+          "local": true
+        }
+      ],
+      "team": [
+        {
+          "name": "Vanessa Baah-Willliams",
+          "url": "https://www.linkedin.com/in/vanessa-baah-williams-1a4953238/"
+        },
+        {
+          "name": "Methusella Nyongesa Misiko",
+          "url": "https://www.linkedin.com/in/methusella-nyongesa-b94a63259/"
         }
       ]
     },
