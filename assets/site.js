@@ -22,7 +22,7 @@
   }
   const projectUrl = p => path(p.page || ('project.html?id=' + encodeURIComponent(p.id)));
   function sourceLinks(project, detail = false) {
-    return `${project.repo ? link(project.repo,'Source code →') : '<span class="private-label">Private source</span>'}${project.demo ? link(project.demo,'Live website →') : ''}${detail && project.evidence ? project.evidence.map(e => link(e.local ? path(e.url) : e.url, escape(e.label))).join('') : ''}${detail ? '' : link(projectUrl(project),'View project <span aria-hidden="true">→</span>')}`;
+    return `${project.repo ? link(project.repo,'Source code →') : '<span class="private-label">Private source</span>'}${project.demo ? link(project.demo,'Live website →') : ''}${project.links ? project.links.map(item => link(item.url, escape(item.label))).join('') : ''}${detail && project.evidence ? project.evidence.map(e => link(e.local ? path(e.url) : e.url, escape(e.label))).join('') : ''}${detail ? '' : link(projectUrl(project),'View project <span aria-hidden="true">→</span>')}`;
   }
   function renderCards() {
     const target = document.getElementById('project-grid');
