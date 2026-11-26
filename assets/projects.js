@@ -157,7 +157,7 @@ window.PORTFOLIO = {
         "Software Development",
         "Cybersecurity"
       ],
-      "status": "In development",
+      "status": "Available on Selar",
       "type": "Reusable application foundation",
       "summary": "A layered ASP.NET Core foundation with identity, granular permissions, reusable CRUD modules, logging, and validated file uploads.",
       "stack": [
@@ -171,7 +171,7 @@ window.PORTFOLIO = {
       "demo": null,
       "private": true,
       "role": "Sole developer · Personal project",
-      "context": "A reusable application starter developed in Standard and Pro editions. Both editions are presented here as one engineering project.",
+      "context": "I built CoreForge to give C# developers a reusable starting point for admin applications. Lite runs on SQLite, while Standard and Pro use SQL Server.",
       "problem": "New web applications repeatedly need the same foundation: authentication, permission checks, data access, administration, and a consistent way to build CRUD features.",
       "solution": "I developed a layered starter with identity management, roles and granular permissions, Category and Product modules, structured logging, and local file-upload validation.",
       "features": [
@@ -186,8 +186,18 @@ window.PORTFOLIO = {
         "Repository and Unit of Work patterns around EF Core",
         "Documentation identifies implemented features and remaining gaps"
       ],
-      "outcome": "A substantial starter foundation with documented setup, architecture, and known limitations.",
-      "limitation": "API authentication and OpenAPI are scaffolding; application API endpoints are not implemented. Azure/AWS storage providers are non-functional stubs. The audit trail has no in-app viewer."
+      "outcome": "The starter kit is available on Selar. The video walks through the Lite dashboard and Categories module and compares the three editions.",
+      "limitation": "API authentication and OpenAPI are scaffolding; application API endpoints are not implemented. Pro cloud storage requires provider configuration. The audit trail has no in-app viewer.",
+      "links": [
+        {
+          "url": "https://youtu.be/YvcaEYkCG94",
+          "label": "Watch the demo"
+        },
+        {
+          "url": "https://selar.com/coreforge-dotnet",
+          "label": "View on Selar"
+        }
+      ]
     },
     {
       "id": "wheei",
