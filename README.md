@@ -128,7 +128,7 @@ Everything needed for the site is local. WHEEI, GitHub, LinkedIn, and email open
 
 ## November 2026 update
 
-Animal Matching Game is included as a completed personal learning project, with Head First C# attribution, source and Windows screenshots. Configured targets are distinguished from tested releases. CyberGs 5.0 recognition records Group I’s first place and 87.5/100 final judges’ team average, links the official results, and preserves the supplied results screenshot. Decoy Forge retains team attribution and prototype limitations. The lecturer start date is October 2025, following the owner’s correction.
+Animal Matching Game is included as a completed personal learning project, with Head First C# attribution, source and Windows screenshots. Configured targets are distinguished from tested releases. CyberGs 5.0 recognition records Group I’s first place, links the official results, and preserves the supplied results screenshot. Decoy Forge retains team attribution and prototype limitations. The lecturer start date is October 2025, following the owner’s correction.
 
 ## CyberGs credential update
 

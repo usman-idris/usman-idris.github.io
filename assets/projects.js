@@ -92,7 +92,7 @@ window.PORTFOLIO = {
       "demo": null,
       "private": true,
       "role": "Code developer · Group I, CYBERGs 5.0",
-      "context": "Developed for the four-week CyberGs 5.0 Cybersecurity & AI Hackathon organised by Panoramic Synergy Enterprises Ltd. Group I won the final judges’ ranking with an average of 87.5/100, scored by all four judges. I developed all project code. Team members: Usman Idris Kwaru, Methusella Nyongesa Misiko, and Vanessa Baah-Willliams. I received a Certificate of Achievement recognising my contribution as an overall winner, a Certificate of Participation, and the official participation badge.",
+      "context": "Developed for the four-week CyberGs 5.0 Cybersecurity & AI Hackathon organised by Panoramic Synergy Enterprises Ltd. Group I was the overall winning team. I developed all project code. Team members: Usman Idris Kwaru, Methusella Nyongesa Misiko, and Vanessa Baah-Willliams. I received a Certificate of Achievement recognising my contribution as an overall winner, a Certificate of Participation, and the official participation badge.",
       "problem": "Generic decoys can look out of place, and a detection alert alone may not help a non-specialist understand what to investigate next.",
       "solution": "I built a local demonstration that creates organisation-aware fictional decoys, scores their believability, suggests placement, and displays trigger events alongside response guidance.",
       "features": [
@@ -107,9 +107,9 @@ window.PORTFOLIO = {
         "SQLite records decoys and trigger events",
         "Bandit and dependency-audit reports included in the project"
       ],
-      "outcome": "Group I placed first in the hackathon’s final judges’ results with 87.5/100. The team presented Decoy Forge, a demonstration prototype with screenshots, a self-test script, and documented limitations. This was a team award; the score is the judges’ team average, not an individual score.",
+      "outcome": "Group I placed first in the hackathon. The team presented Decoy Forge, a demonstration prototype with screenshots, a self-test script, and documented limitations. This was a team award.",
       "limitation": "A hackathon prototype using fictional data and simulated environments. It is not a production security product; a trigger is a signal to investigate, not proof of a breach.",
-      "award": "1st place · Judges’ results · 87.5/100",
+      "award": "1st place · CyberGs 5.0 winning team",
       "evidence": [
         {
           "url": "https://panoramicsynergy.com/cybergs/results.html",
