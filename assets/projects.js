@@ -157,45 +157,63 @@ window.PORTFOLIO = {
         "Software Development",
         "Cybersecurity"
       ],
-      "status": "Available on Selar",
-      "type": "Reusable application foundation",
-      "summary": "A layered ASP.NET Core foundation with identity, granular permissions, reusable CRUD modules, logging, and validated file uploads.",
+      "status": "Released · Gumroad and Selar",
+      "type": "Commercial developer tool",
+      "summary": "A commercial ASP.NET Core 10 MVC starter kit with built-in sign-in, an admin dashboard, and reusable CRUD modules.",
       "stack": [
         "C#",
-        "ASP.NET Core",
+        "ASP.NET Core 10 MVC",
         "EF Core",
+        "SQLite",
         "SQL Server"
       ],
       "visual": "architecture",
       "repo": null,
       "demo": null,
       "private": true,
-      "role": "Sole developer · Personal project",
+      "role": "Sole developer · Commercial software product",
       "context": "I built CoreForge to give C# developers a reusable starting point for admin applications. Lite runs on SQLite, while Standard and Pro use SQL Server.",
       "problem": "New web applications repeatedly need the same foundation: authentication, permission checks, data access, administration, and a consistent way to build CRUD features.",
-      "solution": "I developed a layered starter with identity management, roles and granular permissions, Category and Product modules, structured logging, and local file-upload validation.",
+      "solution": "I built a layered MVC solution with ASP.NET Core Identity, structured logging, and reusable CRUD modules. Standard and Pro add user and role management, granular permissions, product management, and validated image uploads.",
       "features": [
-        "Identity, users, roles, and permission-based authorisation",
-        "Category and Product CRUD modules",
-        "File size, extension, and binary-signature validation",
-        "Structured logging and file-based audit events",
-        "Architecture documentation and unit/integration test projects"
+        "Lite includes a SQLite migration, sign-in, a profile page, an admin dashboard, and Categories CRUD.",
+        "Standard uses SQL Server and adds user and role management, permission overrides, Products CRUD, and local image storage.",
+        "Pro adds Azure Blob Storage and Amazon S3 image-storage options, deployment guides, and a commercial licence for up to three developers.",
+        "Each edition includes editable C# source, automated tests, and Quick Start documentation."
       ],
       "engineering": [
         "Separate Domain, Application, Infrastructure, Persistence, Web, and API projects",
         "Repository and Unit of Work patterns around EF Core",
         "Documentation identifies implemented features and remaining gaps"
       ],
-      "outcome": "The starter kit is available on Selar. The video walks through the Lite dashboard and Categories module and compares the three editions.",
-      "limitation": "API authentication and OpenAPI are scaffolding; application API endpoints are not implemented. Pro cloud storage requires provider configuration. The audit trail has no in-app viewer.",
+      "outcome": "I released Lite, Standard, and Pro on Gumroad under UTechnologies. The walkthrough shows the Lite dashboard and Categories module and compares all three editions.",
+      "limitation": "The Standard and Pro API projects include authentication and OpenAPI scaffolding for adding endpoints. Pro cloud storage requires your own provider account and configuration.",
       "links": [
         {
           "url": "https://youtu.be/YvcaEYkCG94",
           "label": "Watch the demo"
         },
         {
+          "url": "https://techgummo8.gumroad.com/",
+          "label": "View on Gumroad"
+        },
+        {
           "url": "https://selar.com/coreforge-dotnet",
           "label": "View on Selar"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://techgummo8.gumroad.com/l/coreforge-lite",
+          "label": "Lite on Gumroad"
+        },
+        {
+          "url": "https://techgummo8.gumroad.com/l/coreforge-standard",
+          "label": "Standard on Gumroad"
+        },
+        {
+          "url": "https://techgummo8.gumroad.com/l/coreforge-pro",
+          "label": "Pro on Gumroad"
         }
       ]
     },
