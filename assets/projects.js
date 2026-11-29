@@ -311,9 +311,9 @@ window.PORTFOLIO = {
         "Cybersecurity",
         "Software Development"
       ],
-      "status": "Educational tool",
+      "status": "MIT open source · Local teaching demo",
       "type": "Password feedback & analysis",
-      "summary": "An interactive password-analysis tool that explains rule checks, dictionary matches, strength scores, and practical improvement suggestions.",
+      "summary": "A local ASP.NET Core demo that uses invented examples to explain pattern checks, strength scores, and estimated crack time.",
       "stack": [
         "C#",
         "ASP.NET Core MVC",
@@ -327,21 +327,26 @@ window.PORTFOLIO = {
       "role": "Sole developer · Personal project",
       "context": "A personal project exploring how application logic can turn password checks into understandable feedback.",
       "problem": "A strength label by itself gives little guidance about what made a password weak or how to improve it.",
-      "solution": "I developed a checker that combines pattern rules and dictionary detection with a strength meter, estimated entropy, and actionable suggestions.",
+      "solution": "I built a checker that applies pattern rules and a synthetic wordlist and shows how those checks affect a strength score.",
       "features": [
         "Interactive strength score and feedback",
         "Length, character, repetition, and sequence checks",
-        "Dictionary and weak-pattern detection",
-        "Estimated entropy and crack-time display",
-        "Suggestions and a password-generation feature"
+        "Synthetic wordlist and weak-pattern detection",
+        "Illustrative entropy and crack-time estimates"
       ],
       "engineering": [
         "Password analysis is separated into a dedicated service",
-        "Dictionary loading is separated from rule evaluation",
-        "ASP.NET Core MVC serves the interface and analysis endpoint"
+        "Invented examples cover case-insensitive matching and predictable patterns",
+        "ASP.NET Core MVC serves the interface and local analysis endpoint"
       ],
-      "outcome": "An educational application with publicly available source code and setup documentation.",
-      "limitation": "Strength and crack-time estimates are heuristic educational feedback, not a guarantee of password security."
+      "outcome": "I published version 1.0.0 on GitHub with source archives and local setup instructions.",
+      "limitation": "Use invented examples only. The browser sends inputs to the local app, and the scores and crack-time estimates are illustrative.",
+      "links": [
+        {
+          "label": "v1.0.0 source release",
+          "url": "https://github.com/usman-idris/PasswordChecker/releases/tag/v1.0.0"
+        }
+      ]
     },
     {
       "id": "autosysadmin",
@@ -353,37 +358,42 @@ window.PORTFOLIO = {
         "Software Development",
         "Cybersecurity"
       ],
-      "status": "Academic prototype",
-      "type": "Administration & automation",
-      "summary": "A modular administration application exploring file management, encryption, log analysis, and scheduled background work.",
+      "status": "MIT open source · Local administration demo",
+      "type": "File administration & log analysis",
+      "summary": "A local ASP.NET Core administration tool with managed file storage, authenticated encryption, ZIP operations, and log analysis.",
       "stack": [
         "C#",
-        "ASP.NET Core",
-        "Hangfire",
-        "EF Core"
+        "ASP.NET Core MVC",
+        "EF Core",
+        "SQL Server"
       ],
       "visual": "automation",
-      "repo": null,
+      "repo": "https://github.com/usman-idris/AutoSysAdmin",
       "demo": null,
-      "private": true,
-      "role": "Code developer · Advanced Programming coursework",
-      "context": "An Advanced Programming class project. I developed all project code.",
-      "problem": "Administration tasks span files, logs, encryption, and scheduled jobs, making it useful to explore how these responsibilities can be organised behind a single interface.",
-      "solution": "I developed a layered application with dashboard, file-management, encryption, and log-analysis modules, with Hangfire dependencies for background processing.",
+      "private": false,
+      "role": "Sole developer · Personal project",
+      "context": "I built this personal project and presented it in my Advanced Programming class.",
+      "problem": "File operations, encryption, and log analysis require different workflows. I wanted to make each one accessible in a single local application.",
+      "solution": "I built a layered application with separate modules for file management, encryption, archiving, and log analysis. I confined managed files to a dedicated directory outside the web root.",
       "features": [
-        "Administration dashboard",
-        "File-management module",
-        "Encryption module",
-        "Log-analysis module",
-        "Background-processing integration"
+        "Browse, upload, copy, move, and download managed files",
+        "Authenticated encryption for new files and explicit legacy decryption",
+        "ZIP creation and extraction within managed storage",
+        "Regular-expression log analysis and operation history"
       ],
       "engineering": [
         "Core, Application, Infrastructure, and Web projects",
-        "Separate MVC controllers for administration tasks",
-        "Hangfire and EF Core integration"
+        "Shared storage boundary for file, encryption, and archive operations",
+        "EF Core and SQL Server persistence"
       ],
-      "outcome": "An academic codebase demonstrating modular design across administration tasks.",
-      "limitation": "Presented as coursework and a prototype. A production deployment and independent end-to-end validation are not claimed."
+      "outcome": "I published version 1.0.0 on GitHub as an MIT-licensed source release with setup instructions for .NET 10 and local SQL Server.",
+      "limitation": "Designed for one trusted operator on a local machine. Task scheduling remains unfinished.",
+      "links": [
+        {
+          "label": "v1.0.0 source release",
+          "url": "https://github.com/usman-idris/AutoSysAdmin/releases/tag/v1.0.0"
+        }
+      ]
     },
     {
       "id": "animal-matching-game",
@@ -394,7 +404,7 @@ window.PORTFOLIO = {
       "filters": [
         "Software Development"
       ],
-      "status": "Completed personal learning project · Source available",
+      "status": "MIT open source · Windows x64 release",
       "type": "Cross-platform memory game",
       "summary": "A .NET MAUI memory game with shuffled animal pairs, a countdown, a preview phase, locally saved personal bests, and spoken animal cues.",
       "stack": [
@@ -433,8 +443,14 @@ window.PORTFOLIO = {
         "MAUI Preferences persists the best successful time on the current device",
         "The project configures Android, iOS, Mac Catalyst, and Windows targets in a single MAUI project"
       ],
-      "outcome": "Completed as a personal learning project with public source, Windows screenshots, and setup documentation. It broadens my portfolio beyond web applications into native application development.",
-      "limitation": "Inspired by Head First C#, 5th Edition, and presented as an extension of a learning exercise. Screenshots demonstrate Windows; the other configured targets are not claimed as tested releases. No signed installer, app-store release, or hosted web demo is provided. Animal cues are synthesized speech, not recorded animal audio."
+      "outcome": "I released version 1.0.0 on GitHub with a self-contained Windows x64 download, source archives, and setup documentation.",
+      "limitation": "Based on a Head First C#, 5th Edition exercise. The Windows download is an unsigned ZIP. Android, iOS, and Mac Catalyst are configured as source targets.",
+      "links": [
+        {
+          "label": "Windows download",
+          "url": "https://github.com/usman-idris/AnimalMatchingGame/releases/tag/v1.0.0"
+        }
+      ]
     }
   ],
   "otherWork": [
