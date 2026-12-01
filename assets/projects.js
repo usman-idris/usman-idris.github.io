@@ -451,6 +451,50 @@ window.PORTFOLIO = {
           "url": "https://github.com/usman-idris/AnimalMatchingGame/releases/tag/v1.0.0"
         }
       ]
+    },
+    {
+      "id": "career-ledger",
+      "page": "projects/career-ledger.html",
+      "title": "Career Ledger",
+      "number": "09",
+      "category": "Software Development",
+      "filters": [
+        "Software Development"
+      ],
+      "status": "MIT open source · Runs locally",
+      "type": "Job application tracker",
+      "summary": "A job application tracker that turns a reusable CV and a job description into an editable draft, with DOCX export and per-application history.",
+      "stack": [
+        "C#",
+        "ASP.NET Core 10 MVC",
+        "EF Core",
+        "SQL Server"
+      ],
+      "image": null,
+      "imageAlt": null,
+      "visual": "architecture",
+      "repo": "https://github.com/usman-idris/CareerLedger",
+      "demo": null,
+      "private": false,
+      "role": "Personal software project",
+      "context": "Career Ledger brings application tracking and CV tailoring into one workspace. I scoped the workflow around a reusable CV, a saved job description and a draft the applicant can review before downloading.",
+      "problem": "Tailoring a CV for several roles makes it easy to lose track of which draft goes with each application and when to follow up.",
+      "solution": "The application stores job records and CV drafts in SQL Server. It sends source CV text and the job description to the selected AI provider, then stores the suggested CV and flagged qualifications separately for review.",
+      "features": [
+        "Track companies, roles, job descriptions, statuses, deadlines and follow-up dates",
+        "Import a general CV from DOCX or searchable PDF, or paste and edit its text",
+        "Generate drafts with OpenAI, Claude, Gemini or an OpenAI-compatible endpoint",
+        "Edit and export DOCX drafts and keep a history for each application"
+      ],
+      "engineering": [
+        "MVC Areas separate application tracking from the general CV profile",
+        "EF Core repositories scope records to the signed-in account",
+        "A shared provider interface supports cloud APIs and compatible local endpoints",
+        "SQL Server row versions protect application and draft edits against stale saves"
+      ],
+      "outcome": "The core workflow was verified in a browser against SQL Server, covering account isolation, CV import, draft review and DOCX export. Provider adapter checks used simulated responses.",
+      "limitation": "The app runs locally and requires SQL Server. Draft generation requires a configured AI endpoint. PDF import supports searchable text.",
+      "links": []
     }
   ],
   "otherWork": [
